@@ -32,4 +32,4 @@
 - `discord_id` (строка): идентификатор пользователя в Discord.
 - `id` (строка): идентификатор пользователя.
 - `date_registrator` (строка): дата регистрации пользователя.
-- `player` (объект Player): объект игрока, связанный с пользователем.
+- `player` (объект Player): объект [игрока](https://github.com/Zicnet/Politico-Bot/wiki/mysqlrequest-Player), связанный с пользователем.
