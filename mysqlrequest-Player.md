@@ -84,7 +84,7 @@
 - `request_id` (строка): идентификатор игрока.
 - `id` (строка): идентификатор игрока.
 - `political_opinion_id` (строка): идентификатор политического мнения игрока.
-- `political_opinion` (объект PoliticalOpinion): объект политического мнения игрока.
+- `political_opinion` [(объект PoliticalOpinion)](https://github.com/Zicnet/Politico-Bot/wiki/mysqlrequest-Political-Opinion): объект политического мнения игрока.
 - `money` (число): количество денежных средств игрока.
 - `status` (строка): статус игрока.
 - `exp` (число): количество опыта игрока.
